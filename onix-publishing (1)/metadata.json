@@ -1,0 +1,5 @@
+{
+  "name": "Onix Publishing",
+  "description": "Una aplicación para crear y gestionar hojas de reparto (split sheets) musicales de forma sencilla. Define los porcentajes de autoría y editorial para cada colaborador de una obra musical. Incluye un asistente de IA para resolver dudas sobre la industria musical.",
+  "requestFramePermissions": []
+}
